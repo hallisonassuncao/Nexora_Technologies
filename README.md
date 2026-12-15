@@ -1,27 +1,25 @@
 
 # 📦 Nexora Technologies — SIGLO
 
-### Sistema Integrado de Gestão Logística e Operacional
+## Sistema Integrado de Gestão Logística e Operacional
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![DRF](https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge)
 ![REST API](https://img.shields.io/badge/REST-API-009688?style=for-the-badge)
-![Logistics](https://img.shields.io/badge/Logistics-Management-2563EB?style=for-the-badge)
-![Security](https://img.shields.io/badge/Security-Access_Control-005F99?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Protótipo-orange?style=for-the-badge)
 
 ## 📋 Sobre o projeto
 
-O **SIGLO — Sistema Integrado de Gestão Logística e Operacional**, da Nexora Technologies, é uma aplicação web desenvolvida para demonstrar soluções tecnológicas voltadas à gestão logística, ao acompanhamento operacional e à organização de informações empresariais.
+O **SIGLO — Sistema Integrado de Gestão Logística e Operacional** é uma aplicação web desenvolvida no contexto do projeto Nexora Technologies, destinada ao gerenciamento e acompanhamento de informações logísticas e operacionais.
 
-A plataforma utiliza uma arquitetura Full Stack baseada em Python, Django, Django REST Framework (DRF) e SQLite, disponibilizando recursos de gerenciamento de registros, dashboard operacional, previsão de demanda, geração manual de tarefas e exportação de informações.
+A aplicação utiliza uma arquitetura Full Stack baseada em Python, Django, Django REST Framework e SQLite, disponibilizando um dashboard operacional, gerenciamento de registros, projeção de demanda, geração de tarefas e exportação de informações.
 
-O projeto busca demonstrar como a transformação digital pode contribuir para a eficiência operacional, a centralização de informações e o apoio à tomada de decisões.
+O projeto busca demonstrar a aplicação de soluções tecnológicas na organização dos processos empresariais, no planejamento operacional e na transformação digital.
 
 > [!IMPORTANT]
-> O sistema possui caráter demonstrativo e está configurado para execução em ambiente de desenvolvimento local. A utilização em produção depende de avaliações técnicas, operacionais e de segurança.
+> O projeto possui caráter demonstrativo e está configurado para execução em ambiente de desenvolvimento local.
 
 ---
 
@@ -32,30 +30,28 @@ O projeto busca demonstrar como a transformação digital pode contribuir para a
 - Disponibilizar indicadores operacionais.
 - Auxiliar no planejamento de demanda.
 - Organizar tarefas operacionais.
-- Disponibilizar informações por meio de uma API REST.
 - Implementar autenticação e controle de acesso.
+- Disponibilizar uma API REST.
 - Facilitar a exportação de informações.
-- Aplicar boas práticas de desenvolvimento Full Stack.
-- Demonstrar soluções tecnológicas aplicadas à logística.
-- Apoiar a transformação digital dos processos empresariais.
+- Aplicar boas práticas de desenvolvimento de software.
+- Contribuir para a transformação digital dos processos empresariais.
 
 ---
 
 ## 🚀 Funcionalidades
 
-| Funcionalidade | Descrição |
-|---|---|
-| 📊 Dashboard operacional | Visualização de informações operacionais |
-| 📦 Gestão logística | Organização dos registros logísticos |
-| ⚙️ Gestão operacional | Acompanhamento das informações cadastradas |
-| 📈 Previsão de demanda | Projeção semanal baseada na demanda diária informada |
-| 📋 Gestão de tarefas | Geração manual de tarefas pelo dashboard |
-| 🔐 Autenticação | Acesso mediante usuário e senha |
-| 👥 Administração | Gerenciamento de usuários e registros |
-| 🗃️ CRUD | Operações de cadastro, consulta, edição e exclusão pelo Django Admin |
-| 📡 API REST | Interface de acesso destinada a administradores |
-| 📤 Exportação CSV | Exportação de informações pelo dashboard |
-| 🗄️ Banco de dados | Persistência de informações com SQLite |
+- Dashboard operacional.
+- Gerenciamento de registros logísticos.
+- Acompanhamento de informações operacionais.
+- Cadastro, consulta, edição e exclusão pelo Django Admin.
+- Projeção semanal de demanda.
+- Geração manual de tarefas.
+- Autenticação de usuários.
+- Controle de permissões administrativas.
+- API REST destinada a administradores.
+- Exportação de informações em CSV.
+- Persistência de dados com SQLite.
+- Administração de usuários e registros.
 
 ---
 
@@ -67,13 +63,12 @@ O projeto busca demonstrar como a transformação digital pode contribuir para a
 | Django | Framework de desenvolvimento web |
 | Django REST Framework | Desenvolvimento da API REST |
 | Django ORM | Gerenciamento e persistência dos dados |
-| Django Admin | Administração de registros e usuários |
+| Django Admin | Administração de usuários e registros |
 | SQLite | Banco de dados relacional |
 | JSON | Representação de informações na API |
 | CSV | Exportação de informações |
-| PowerShell | Configuração e execução do ambiente Windows |
-| Git | Controle de versão |
-| GitHub | Hospedagem e documentação do código-fonte |
+| PowerShell | Configuração e execução do ambiente |
+| Git e GitHub | Controle de versão |
 | Visual Studio Code | Ambiente de desenvolvimento |
 
 ---
@@ -90,11 +85,9 @@ SIGLO/
 └── README.md
 ```
 
-Estrutura resumida dos principais componentes identificados nas instruções de instalação.
+Estrutura resumida dos principais componentes do sistema.
 
-O ambiente virtual `.venv` e o banco de dados local são criados durante a configuração do projeto.
-
-Esses arquivos não devem ser incluídos no controle de versão quando contiverem informações locais ou sensíveis.
+O ambiente virtual `.venv` e o banco de dados SQLite são criados durante a instalação.
 
 ---
 
@@ -112,11 +105,9 @@ Antes de executar o projeto, instale:
 
 ## 💻 Instalação e execução
 
-### 1. Configurar o ambiente virtual — Windows
+### 1. Criar o ambiente virtual
 
-Abra o terminal do Visual Studio Code na raiz do projeto.
-
-Crie o ambiente virtual:
+Abra o terminal na raiz do projeto.
 
 ```powershell
 py -m venv .venv
@@ -152,7 +143,7 @@ py -m venv .venv
 .\.venv\Scripts\python.exe manage.py createsuperuser
 ```
 
-Informe o nome de usuário, e-mail e senha solicitados pelo Django.
+Informe os dados solicitados pelo Django.
 
 ### 7. Iniciar o servidor
 
@@ -164,7 +155,7 @@ Sistema disponível em:
 
 http://127.0.0.1:8000/
 
-Utilize as credenciais criadas durante a configuração.
+Utilize as credenciais cadastradas durante a criação do usuário.
 
 ---
 
@@ -207,24 +198,24 @@ flowchart LR
     P --> J
 ```
 
-A arquitetura conceitual representa a separação de responsabilidades entre interface, autenticação, regras de negócio, serviços, API REST e persistência de dados.
+A arquitetura conceitual utiliza separação de responsabilidades entre interface, autenticação, regras de negócio, API REST e persistência de dados.
 
 ---
 
 ## 📊 Dashboard operacional
 
-O dashboard disponibiliza informações relacionadas à gestão logística e operacional.
+O dashboard disponibiliza uma visão das informações logísticas e operacionais cadastradas no sistema.
 
-### Recursos
+### Recursos disponíveis
 
-- Visualização das informações cadastradas.
-- Acompanhamento operacional.
+- Visualização de informações operacionais.
 - Consulta de indicadores disponíveis.
-- Projeção de demanda semanal.
+- Acompanhamento dos registros.
+- Projeção semanal de demanda.
 - Geração manual de tarefas.
 - Exportação de informações em CSV.
 
-### Fluxo conceitual
+### Fluxo de processamento
 
 ```mermaid
 flowchart LR
@@ -232,32 +223,28 @@ flowchart LR
     B --> C[Backend Django]
     C --> D[Processamento dos Dados]
     D --> E[Dashboard]
-    D --> F[Previsão de Demanda]
-    E --> G[Usuário]
+    E --> F[Indicadores]
+    E --> G[Previsão de Demanda]
     E --> H[Exportação CSV]
-    E --> I[Geração Manual de Tarefas]
+    E --> I[Geração de Tarefas]
 ```
-
-O dashboard utiliza as informações disponíveis no banco de dados da aplicação.
 
 ---
 
 ## 📦 Gestão logística e operacional
 
-O módulo de gestão permite organizar os registros relacionados às atividades logísticas e operacionais.
-
-As operações de gerenciamento são realizadas pelo painel administrativo do Django.
+O gerenciamento dos registros é realizado pelo painel administrativo do Django.
 
 ### Operações CRUD
 
 | Operação | Descrição | Disponibilidade |
 |---|---|---|
-| Create | Cadastro de registros | Django Admin |
-| Read | Consulta de registros | Django Admin |
-| Update | Atualização de registros | Django Admin |
-| Delete | Exclusão de registros | Django Admin |
+| Create | Cadastro de registros | Implementado |
+| Read | Consulta de registros | Implementado |
+| Update | Atualização de registros | Implementado |
+| Delete | Exclusão de registros | Implementado |
 
-As operações dependem das permissões concedidas ao usuário.
+As operações são realizadas pelo Django Admin, conforme as permissões concedidas ao usuário.
 
 ### Fluxo de gerenciamento
 
@@ -265,6 +252,7 @@ As operações dependem das permissões concedidas ao usuário.
 flowchart TD
     A[Administrador] --> B[Django Admin]
     B --> C{Operação CRUD}
+
     C --> D[Cadastro]
     C --> E[Consulta]
     C --> F[Edição]
@@ -278,23 +266,21 @@ flowchart TD
     H --> I[(SQLite)]
 ```
 
-A versão atual não disponibiliza um módulo dedicado de gerenciamento de pedidos.
+A versão atual não possui um módulo dedicado de gerenciamento de pedidos.
 
 ---
 
 ## 📈 Previsão de demanda
 
-O SIGLO disponibiliza uma projeção de demanda semanal baseada em uma regra matemática simples.
+O sistema disponibiliza uma projeção semanal de demanda baseada em uma regra matemática.
 
-O cálculo utiliza a demanda diária informada, multiplicada por sete dias.
-
-### Fórmula
+### Fórmula utilizada
 
 ```text
 Demanda Semanal = Demanda Diária × 7
 ```
 
-### Exemplos de cálculo
+### Exemplos demonstrativos
 
 | Demanda diária | Período | Demanda semanal |
 |---:|---:|---:|
@@ -304,39 +290,26 @@ Demanda Semanal = Demanda Diária × 7
 | 200 unidades | 7 dias | 1.400 unidades |
 | 500 unidades | 7 dias | 3.500 unidades |
 
-Os valores apresentados são exemplos ilustrativos.
-
-### Fluxo de processamento
+### Fluxo de cálculo
 
 ```mermaid
 flowchart TD
-    A[Demanda Diária Informada] --> B[Regra de Cálculo]
+    A[Demanda Diária Informada] --> B[Processamento]
     B --> C[Multiplicação por 7]
     C --> D[Projeção Semanal]
     D --> E[Dashboard Operacional]
 ```
 
-### Características
-
-- Cálculo determinístico.
-- Projeção para sete dias.
-- Processamento baseado na demanda informada.
-- Apoio ao planejamento operacional.
-- Ausência de treinamento de modelos.
-- Ausência de análise preditiva por Machine Learning.
-
 > [!IMPORTANT]
-> A previsão atual não utiliza inteligência artificial, aprendizado de máquina ou modelos estatísticos avançados. Trata-se de uma projeção matemática que pressupõe demanda diária constante.
+> A previsão utiliza uma regra matemática determinística, considerando uma demanda diária constante. Não utiliza inteligência artificial, Machine Learning ou modelos estatísticos avançados.
 
 ---
 
-## 📋 Gestão de tarefas operacionais
+## 📋 Gestão de tarefas
 
-O sistema disponibiliza um recurso de geração manual de tarefas pelo dashboard.
+O sistema disponibiliza a geração manual de tarefas operacionais por meio do dashboard.
 
-O objetivo é demonstrar a organização de atividades relacionadas aos processos operacionais.
-
-### Fluxo conceitual
+### Fluxo de funcionamento
 
 ```mermaid
 flowchart TD
@@ -346,9 +319,9 @@ flowchart TD
     D --> E[Registro Operacional]
 ```
 
-A geração depende de uma ação manual do usuário.
+A geração de tarefas depende de uma ação manual do usuário.
 
-A versão atual não contempla um assistente virtual ou mecanismo de automação inteligente de tarefas.
+A versão atual não possui assistente virtual ou automação inteligente de tarefas.
 
 ---
 
@@ -358,7 +331,7 @@ O projeto utiliza SQLite integrado ao ORM do Django.
 
 O banco de dados é criado durante a instalação, após a execução das migrações.
 
-### Organização conceitual
+### Organização conceitual dos dados
 
 ```mermaid
 flowchart LR
@@ -374,7 +347,7 @@ flowchart LR
     F --> G
 ```
 
-O diagrama representa os principais grupos de informações e recursos do sistema, não necessariamente os nomes físicos das tabelas ou suas cardinalidades.
+O diagrama representa conceitualmente os principais grupos de informações do sistema, não necessariamente os nomes físicos das tabelas.
 
 ### Características
 
@@ -385,25 +358,17 @@ O diagrama representa os principais grupos de informações e recursos do sistem
 - Configuração simplificada.
 - Adequado ao ambiente demonstrativo.
 
-Para uma eventual implantação empresarial, recomenda-se avaliar a utilização de PostgreSQL.
-
 ---
 
 ## 📡 API REST
 
 O sistema disponibiliza uma API REST desenvolvida com Django REST Framework.
 
-O acesso à API é destinado a administradores.
-
 ### Endereço principal
 
 ```http
 /api/
 ```
-
-### Endereço local
-
-http://127.0.0.1:8000/api/
 
 ### Características
 
@@ -412,10 +377,8 @@ http://127.0.0.1:8000/api/
 | Framework | Django REST Framework |
 | Arquitetura | REST |
 | Acesso | Administradores |
-| Representação de dados | JSON |
+| Formato de dados | JSON |
 | Persistência | Django ORM e SQLite |
-
-Os endpoints específicos e os métodos HTTP disponíveis devem ser consultados na configuração da API.
 
 ### Fluxo de comunicação
 
@@ -424,23 +387,17 @@ sequenceDiagram
     participant U as Administrador
     participant A as API REST
     participant D as Django REST Framework
-    participant P as Permissões
     participant B as SQLite
 
     U->>A: Solicitação HTTP
-    A->>D: Processa solicitação
-    D->>P: Verifica autenticação e permissões
-
-    alt Acesso autorizado
-        P-->>D: Permissão concedida
-        D->>B: Executa operação autorizada
-        B-->>D: Retorna informações
-        D-->>U: Resposta da API
-    else Acesso não autorizado
-        P-->>D: Permissão negada
-        D-->>U: Acesso negado
-    end
+    A->>D: Valida autenticação e permissões
+    D->>B: Executa operação autorizada
+    B-->>D: Retorna informações
+    D-->>A: Processa resposta
+    A-->>U: Retorna dados
 ```
+
+Os endpoints específicos e os métodos HTTP disponíveis devem ser consultados na configuração da API.
 
 ---
 
@@ -452,38 +409,33 @@ O sistema utiliza os mecanismos de autenticação e autorização disponibilizad
 
 - Autenticação por usuário e senha.
 - Gerenciamento de usuários.
-- Controle de permissões administrativas.
-- Acesso restrito à API REST.
+- Controle de permissões.
+- Restrição administrativa da API REST.
 - Administração dos registros.
-- Armazenamento de senhas por meio dos mecanismos de hash do Django.
+- Armazenamento de senhas com hash pelo Django.
 
 ### Fluxo de autenticação
 
 ```mermaid
 flowchart TD
-    A[Usuário] --> B[Tela de Login]
-    B --> C[Autenticação Django]
-    C --> D{Credenciais Válidas?}
+    A[Usuário] --> B[Autenticação Django]
+    B --> C{Credenciais válidas?}
 
-    D -->|Não| E[Acesso Negado]
-    D -->|Sim| F[Verificação de Permissões]
+    C -->|Não| D[Acesso negado]
+    C -->|Sim| E[Verificação de permissões]
 
-    F --> G[Dashboard]
-    F --> H{Administrador Autorizado?}
+    E --> F[Dashboard]
+    E --> G{Administrador autorizado?}
 
-    H -->|Sim| I[Django Admin e API REST]
-    H -->|Não| J[Acesso Administrativo Restrito]
+    G -->|Sim| H[Django Admin e API REST]
+    G -->|Não| I[Acesso administrativo restrito]
 ```
-
-As permissões devem ser configuradas de acordo com as responsabilidades de cada usuário.
 
 ---
 
 ## ⚙️ Administração do sistema
 
-O gerenciamento administrativo é realizado pelo Django Admin.
-
-Para criar um superusuário:
+Para criar um superusuário, execute:
 
 ```powershell
 .\.venv\Scripts\python.exe manage.py createsuperuser
@@ -503,8 +455,7 @@ http://127.0.0.1:8000/admin/
 - Atualização de registros.
 - Exclusão de registros conforme autorização.
 
-> [!WARNING]
-> O acesso administrativo deve ser concedido exclusivamente a usuários autorizados.
+O acesso administrativo deve ser concedido exclusivamente a usuários autorizados.
 
 ---
 
@@ -512,16 +463,11 @@ http://127.0.0.1:8000/admin/
 
 O dashboard disponibiliza a exportação de informações em formato CSV.
 
-### Formatos disponíveis
-
 | Formato | Situação |
 |---|---|
 | CSV | Implementado |
-| JSON | Disponível por meio da API REST |
+| JSON | Disponível pela API REST |
 | PDF | Não implementado |
-| XLSX | Não informado no escopo atual |
-
-Os arquivos CSV podem ser utilizados em ferramentas externas para organização e análise de informações.
 
 ### Fluxo de exportação
 
@@ -534,58 +480,60 @@ flowchart LR
     E --> F[Usuário]
 ```
 
+Os arquivos CSV podem ser utilizados em ferramentas externas de análise e organização de dados.
+
 ---
 
 ## 🛡️ Segurança da informação
 
-O projeto utiliza mecanismos de segurança disponibilizados pelo Django e pelo Django REST Framework.
+O projeto utiliza mecanismos de segurança disponibilizados pelo Django e Django REST Framework.
 
 ### Recursos atuais
 
 - Autenticação de usuários.
 - Controle de permissões.
-- Proteção das credenciais de autenticação.
-- Restrição administrativa da API REST.
-- Gerenciamento de acesso ao Django Admin.
+- Armazenamento de senhas com hash.
+- Restrição de acesso administrativo.
+- API REST destinada a administradores.
+- Gerenciamento de usuários e grupos.
 
 ### Recomendações de segurança
 
 - Utilizar senhas fortes.
-- Restringir o acesso administrativo.
 - Proteger as variáveis de ambiente.
+- Restringir o acesso administrativo.
 - Atualizar as dependências.
 - Configurar HTTPS.
 - Implementar backups protegidos.
 - Monitorar acessos.
 - Realizar testes de segurança.
-- Revisar periodicamente as permissões.
 - Implementar mecanismos dedicados de auditoria.
 
-> [!IMPORTANT]
-> A versão atual não possui um módulo dedicado de auditoria operacional. Os mecanismos existentes não substituem uma avaliação completa de segurança.
+> [!WARNING]
+> A versão atual não possui um módulo dedicado de auditoria operacional.
 
 ---
 
 ## 🔏 Privacidade e proteção de dados
 
-Antes da utilização do sistema em um ambiente empresarial, devem ser avaliados os requisitos relacionados à proteção de informações e à Lei Geral de Proteção de Dados (LGPD).
+Antes da utilização do sistema em um ambiente empresarial, devem ser avaliados os requisitos relacionados à Lei Geral de Proteção de Dados (LGPD).
 
 - Política de acesso às informações.
 - Finalidade do tratamento dos dados.
 - Base legal aplicável.
 - Minimização dos dados coletados.
 - Política de retenção e descarte.
-- Proteção de credenciais.
+- Proteção das credenciais.
 - Segurança do banco de dados.
-- Proteção de backups.
+- Proteção dos backups.
 - Monitoramento de acessos.
 - Procedimentos de resposta a incidentes.
 
-A utilização de mecanismos de autenticação e autorização não representa conformidade automática com a LGPD.
+A implementação de mecanismos de segurança não representa conformidade automática com a LGPD.
 
 ---
 
-## 🧪 Verificação e testes
+## 🧪 Testes e verificações
 
 Para verificar as configurações do Django:
 
@@ -593,7 +541,7 @@ Para verificar as configurações do Django:
 .\.venv\Scripts\python.exe manage.py check
 ```
 
-Para executar eventuais testes automatizados disponíveis no projeto:
+Para executar os testes automatizados disponíveis, caso tenham sido implementados:
 
 ```powershell
 .\.venv\Scripts\python.exe manage.py test
@@ -611,16 +559,16 @@ Para executar eventuais testes automatizados disponíveis no projeto:
 | Tarefas | Validar a geração manual |
 | API REST | Verificar autenticação e permissões |
 | Exportação CSV | Conferir os dados exportados |
-| Banco de dados | Validar a persistência das informações |
+| Banco de dados | Validar a persistência |
 | Segurança | Identificar possíveis vulnerabilidades |
 
-A existência, a cobertura e os resultados dos testes automatizados devem ser confirmados no ambiente de desenvolvimento.
+A existência, a cobertura e os resultados dos testes devem ser confirmados no ambiente de desenvolvimento.
 
 ---
 
 ## 🌐 Configuração para produção
 
-A configuração atual é destinada à execução local do protótipo.
+A configuração atual é destinada exclusivamente à execução local.
 
 Antes de uma eventual implantação empresarial, recomenda-se:
 
@@ -628,7 +576,7 @@ Antes de uma eventual implantação empresarial, recomenda-se:
 |---|---|
 | Banco de dados | PostgreSQL |
 | Comunicação | HTTPS |
-| Servidor | WSGI ou ASGI adequado à produção |
+| Servidor | WSGI ou ASGI |
 | SECRET_KEY | Chave aleatória e protegida |
 | DEBUG | Desativado |
 | ALLOWED_HOSTS | Configuração de hosts autorizados |
@@ -638,10 +586,9 @@ Antes de uma eventual implantação empresarial, recomenda-se:
 | Auditoria | Implementação de módulo dedicado |
 | Segurança | Testes de vulnerabilidades |
 | Desempenho | Testes de carga |
-| Infraestrutura | Ambiente de hospedagem adequado |
 | Privacidade | Avaliação de adequação à LGPD |
 
-O servidor de desenvolvimento do Django não deve ser utilizado como servidor de produção.
+O servidor de desenvolvimento do Django não deve ser utilizado em produção.
 
 ---
 
@@ -675,9 +622,9 @@ http://127.0.0.1:8001/
 
 ## 📐 Decisões de projeto
 
-- Utilização do Python e Django para desenvolvimento Full Stack.
+- Utilização do Python e Django para desenvolvimento web.
 - Django REST Framework para disponibilização da API REST.
-- SQLite como banco de dados local.
+- SQLite como banco de dados padrão.
 - ORM do Django para gerenciamento dos dados.
 - Django Admin para operações CRUD.
 - Controle de acesso administrativo.
@@ -695,19 +642,17 @@ http://127.0.0.1:8001/
 |---|---|
 | Sistema Web Django | Implementado |
 | Dashboard operacional | Implementado |
-| Gestão de registros logísticos | Implementado |
-| Gestão de registros operacionais | Implementado |
+| Gestão logística | Implementado |
+| Gestão operacional | Implementado |
 | CRUD pelo Django Admin | Implementado |
 | Autenticação | Implementado |
 | Controle de permissões | Implementado |
 | API REST administrativa | Implementado |
-| Django REST Framework | Implementado |
 | SQLite | Implementado |
-| Previsão de demanda por regra | Implementado |
+| Projeção de demanda por regra | Implementado |
 | Geração manual de tarefas | Implementado |
 | Exportação CSV | Implementado |
 | Machine Learning | Não implementado |
-| Inteligência artificial generativa | Não implementado |
 | Assistente virtual | Não implementado |
 | Integração com WhatsApp | Não implementado |
 | Gestão de pedidos | Não implementado |
@@ -727,10 +672,9 @@ http://127.0.0.1:8001/
 - Rastreamento de entregas.
 - Planejamento e otimização de rotas.
 - Integração com mapas interativos.
-- Monitoramento de operações em tempo real.
-- Ampliação dos indicadores logísticos.
+- Ampliação dos indicadores operacionais.
 - Desenvolvimento de recursos de Business Intelligence.
-- Implementação de previsão de demanda com Machine Learning.
+- Previsão de demanda com Machine Learning.
 - Desenvolvimento de assistente virtual.
 - Integração com WhatsApp Business API.
 - Notificações automatizadas.
@@ -743,7 +687,7 @@ http://127.0.0.1:8001/
 - Integração contínua com GitHub Actions.
 - Automação de pipelines CI/CD.
 - Monitoramento da aplicação.
-- Implantação em infraestrutura de produção.
+- Implantação em ambiente de produção.
 
 Essas funcionalidades representam possibilidades de evolução e não fazem parte do escopo atual.
 
@@ -755,17 +699,15 @@ Essas funcionalidades representam possibilidades de evolução e não fazem part
 - Banco de dados SQLite.
 - Operações CRUD concentradas no Django Admin.
 - API REST destinada a administradores.
-- Previsão de demanda baseada em cálculo matemático simples.
-- Ausência de modelos de Machine Learning.
+- Projeção de demanda baseada em cálculo matemático simples.
+- Ausência de Machine Learning.
 - Geração manual de tarefas.
 - Ausência de integração com WhatsApp.
 - Ausência de assistente virtual.
-- Ausência de módulo de pedidos.
+- Ausência de gerenciamento de pedidos.
 - Ausência de auditoria dedicada.
 - Ausência de exportação PDF.
 - Necessidade de revisão técnica e de segurança antes da implantação.
-
-O sistema não substitui uma plataforma logística empresarial homologada.
 
 ---
 
@@ -787,29 +729,27 @@ Projeto voltado à aplicação de conhecimentos relacionados a:
 - Indicadores Operacionais.
 - Supply Chain Management.
 - Transformação Digital.
-- Automação de Processos.
 
 ---
 
 ## 👨‍💻 Autoria
 
 - **Autor:** Hallison Assunção Costa
-- **Projeto:** SIGLO
+- **Projeto:** SIGLO — Sistema Integrado de Gestão Logística e Operacional
 - **Organização do projeto:** Nexora Technologies
 - **Área:** Desenvolvimento de Software Full Stack
 - **Segmento:** Gestão Logística e Operacional
-- **Localidade:** Brasília — Distrito Federal
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hallisonassuncao)
 
 ---
 
 <p align="center">
-  <strong>NEXORA TECHNOLOGIES</strong>
+  <strong>Nexora Technologies</strong>
 </p>
 
 <p align="center">
-  SIGLO — Sistema Integrado de Gestão Logística e Operacional
+  Sistema Integrado de Gestão Logística e Operacional — SIGLO
 </p>
 
 <p align="center">
@@ -817,5 +757,5 @@ Projeto voltado à aplicação de conhecimentos relacionados a:
 </p>
 
 <p align="center">
-  📦 Tecnologia • Logística • Inovação • Eficiência Operacional
+  Tecnologia, inovação e eficiência operacional.
 </p>
