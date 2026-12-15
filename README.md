@@ -813,7 +813,7 @@ Projeto voltado à aplicação de conhecimentos relacionados a:
 </p>
 
 <p align="center">
-  Desenvolvido para fins acadêmicos e demonstrativos.
+ 
 </p>
 
 <p align="center">
